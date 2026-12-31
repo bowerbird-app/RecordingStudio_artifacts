@@ -6,9 +6,9 @@ source "https://rubygems.org"
 gemspec
 
 # recording_studio and flat_pack are not published to RubyGems; resolve the gemspec pins from GitHub.
-# Core 7 requires flat_pack >= 0.1.315. This app pins flat_pack 0.2.
-gem "flat_pack", "~> 0.2", github: "bowerbird-app/flatpack", tag: "v0.2.0"
-gem "recording_studio", "~> 7.8", github: "bowerbird-app/RecordingStudio", tag: "v7.8.0"
+# Core 7 requires flat_pack >= 0.1.315. This app pins flat_pack 0.5.
+gem "flat_pack", "~> 0.5", github: "bowerbird-app/flatpack", tag: "v0.5.42"
+gem "recording_studio", "~> 7.17", github: "bowerbird-app/RecordingStudio", tag: "v7.17.0"
 
 gem "devise"
 gem "puma"

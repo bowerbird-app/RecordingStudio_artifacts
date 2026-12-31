@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-31
+
+### Changed
+- Development pins: root and dummy Recording Studio `v7.8.0` → `v7.17.0` (`~> 7.17`). Dummy Accessible `v0.55.0` → `v0.70.0` (`~> 0.70`), Trashable `v1.2.3` → `v1.3.4` (`~> 1.3`), Root Switchable `v0.16.1` → `v0.22.1` (`~> 0.22`), Metrics `v0.9.2` → `v0.11.1` (`~> 0.11`), Cache `v0.7.1` → `v0.10.0` (`~> 0.10`). Root and dummy FlatPack `v0.2.0` → `v0.5.42` (`~> 0.5`).
+- Gemspec runtime dependencies stay `aws-sdk-s3 ~> 1`, `rails ~> 8.1.0`, and `recording_studio >= 7.0, < 8.0`. There is no gemspec floor on `flat_pack`. Runtime does not change.
+- Security: lockfile-only dependency updates (action_text-trix 2.1.19 → 2.1.21, bootsnap 1.26.0 → 1.27.1, brakeman 8.1.0 → 8.1.1, crass 1.0.8 → 1.0.10, kamal 2.12.0 → 2.13.0, net-ssh 7.3.8 → 7.3.11, nokogiri 1.19.7 → 1.20.0, puma 8.1.1 → 8.2.1, rack 3.2.8 → 3.2.9, rdoc 8.1.0 → 8.2.0, simplecov 1.3.2 → 1.3.3, websocket-driver 0.8.2 → 0.9.2, websocket-extensions 0.1.5 → 0.3.0). Dummy `net-scp` stays 4.1.0 and `net-sftp` stays 4.0.0. Dummy lock has no `openssl` gem.
+- Ruby 3.3.14 (.ruby-version) for CVE-2026-132825.
+
+### Upgrade notes
+- Bump to `recording_studio_artifacts` `0.7.0`.
+- No artifacts schema change. Hosts already on Recording Studio `>= 7.0, < 8.0` keep that gemspec range.
+- Development and dummy Gemfiles that pin these GitHub tags should use the tags above. Accessible 0.70 requires Recording Studio `>= 7.7.0`.
+- Hosts MUST run any Recording Studio migrations added after 7.8 if they have not. This gem does not ship them.
+
 ## [0.6.0] - 2026-11-19
 
 ### Changed
@@ -282,7 +296,8 @@ New addons copied from this template are born on Recording Studio 4.x.
 - Comprehensive README and documentation
 - Basic test suite with Minitest
 
-[Unreleased]: https://github.com/bowerbird-app/RecordingStudio_artifacts/compare/v0.6.0...HEAD
+[Unreleased]: https://github.com/bowerbird-app/RecordingStudio_artifacts/compare/v0.7.0...HEAD
+[0.7.0]: https://github.com/bowerbird-app/RecordingStudio_artifacts/compare/v0.6.0...v0.7.0
 [0.6.0]: https://github.com/bowerbird-app/RecordingStudio_artifacts/compare/v0.5.2...v0.6.0
 [0.5.2]: https://github.com/bowerbird-app/RecordingStudio_artifacts/compare/v0.5.1...v0.5.2
 [0.2.3]: https://github.com/bowerbird-app/RecordingStudio_artifacts/releases/tag/v0.2.3

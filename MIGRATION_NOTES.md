@@ -1,5 +1,11 @@
 # Migration Notes
 
+## 0.7.0
+
+- No artifacts schema change. Development pins move to Recording Studio `v7.17.0`, Accessible `v0.70.0`, Trashable `v1.3.4`, Root Switchable `v0.22.1`, Metrics `v0.11.1`, Cache `v0.10.0`, and FlatPack `v0.5.42`. Gemspec range stays `>= 7.0, < 8.0`. Runtime dependencies do not change.
+- Hosts MUST run any Recording Studio migrations added after 7.8 if they have not. This gem does not ship them, and the dummy app does not copy them unless a later core version requires a dummy schema change.
+- See `CHANGELOG.md` `[0.7.0]` upgrade notes.
+
 ## 0.6.0
 
 - No artifacts schema change. Development pins move to Recording Studio `v7.8.0`, Accessible `v0.55.0`, Trashable `v1.2.3`, Root Switchable `v0.16.1`, Metrics `v0.9.2`, Cache `v0.7.1`, and FlatPack `v0.2.0`. Gemspec range stays `>= 7.0, < 8.0`.
@@ -17,9 +23,9 @@
 
 - Ruby 3.3 or newer
 - Rails 8.1 or newer
-- Recording Studio 7.x (`>= 7.0, < 8.0` in the gemspec; dummy GitHub tag `v7.8.0`)
-- Accessible dummy tag `v0.55.0`, Trashable dummy tag `v1.2.3` (`require: false`), Root Switchable dummy tag `v0.16.1`, Metrics dummy tag `v0.9.2`, and Cache dummy tag `v0.7.1`
-- FlatPack dummy tag `v0.2.0`
+- Recording Studio 7.x (`>= 7.0, < 8.0` in the gemspec; dummy GitHub tag `v7.17.0`)
+- Accessible dummy tag `v0.70.0`, Trashable dummy tag `v1.3.4` (`require: false`), Root Switchable dummy tag `v0.22.1`, Metrics dummy tag `v0.11.1`, and Cache dummy tag `v0.10.0`
+- FlatPack dummy tag `v0.5.42`
 - Dummy database includes core 6.9's `recording_studio_events.root_recording_id` migration. Hosts that write events on Recording Studio 6.9+ need that column. This gem does not add an artifacts table migration for it.
 - `aws-sdk-s3` (gemspec runtime dependency for Cloudflare R2)
 - Public RubyGems and GitHub access for dependency installation
